@@ -1,0 +1,9 @@
+project: savantenvs/libCacheSim
+target: traceUtils_conv
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/traceUtils_conv/testsuite
+cmds:
+  - cmd: /mayhem/traceUtils_conv
+    libfuzzer: true
+    timeout: 20

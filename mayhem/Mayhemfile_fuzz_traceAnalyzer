@@ -1,0 +1,8 @@
+project: savantenvs/libCacheSim
+target: fuzz_traceAnalyzer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_traceAnalyzer/testsuite
+cmds:
+  - cmd: /mayhem/traceAnalyzer @@ oracleGeneral --all -o az_out
+    timeout: 20

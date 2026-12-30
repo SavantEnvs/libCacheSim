@@ -1,0 +1,9 @@
+project: savantenvs/libCacheSim
+target: traceUtils_lcpPrint
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/traceUtils_lcpPrint/testsuite
+cmds:
+  - cmd: /mayhem/traceUtils_lcpPrint
+    libfuzzer: true
+    timeout: 20
